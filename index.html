@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMA Facturación y Stock+ | Sistema de Gestión Comercial y Punto de Venta</title>
+  <meta name="description" content="Escaneá productos, cobrá con QR, tarjeta o efectivo y facturá con ARCA o Ticket NO Fiscal (Comprobante X). Licencia de por vida sin pago mensual." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#inicio" class="brand">
+        <img src="assets/logo.png" alt="Logo DMA Facturación y Stock+" class="brand-logo" />
+        <span class="brand-name">DMA <span class="text-accent">Facturación y Stock+</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#caracteristicas">Características</a>
+        <a href="#vista-previa">Vista Previa</a>
+        <a href="#licencia">Licencia</a>
+        <a href="#descargar">Descargar Demo</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema">
+          <span class="icon-sun">☀</span>
+          <span class="icon-moon">🌙</span>
+        </button>
+        <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-primary btn-sm nav-cta">
+          Cotizar por WhatsApp
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="dot"></span> Compatible con ARCA (AFIP) • Súper fácil de instalar y usar
+        </div>
+        <h1>Tus ventas y tu inventario, <span class="text-accent">siempre bajo control.</span></h1>
+        <p class="hero-subtitle">
+          Escaneá productos, cobrá con QR, tarjeta o efectivo y facturá con ARCA o Ticket NO Fiscal (Comprobante X). <strong>Cada venta actualiza tu stock y tu caja al instante.</strong>
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#descargar" class="btn btn-primary btn-lg">
+            ⬇ Descargar Demo Gratuita (10 días)
+          </a>
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-outline btn-lg">
+            💬 Solicitar Cotización
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <span>✔ NO es un sistema de pago mensual</span>
+          <span>✔ Impresoras 58mm y 80mm</span>
+          <span>✔ En 15 min hacés tus primeras ventas</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img
+            src="assets/portada-oscura.jpg"
+            data-dark="assets/portada-oscura.jpg"
+            data-light="assets/portada-clara.jpg"
+            alt="Interfaz de DMA Facturación y Stock+"
+            class="theme-image hero-img"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="licencia">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Inversión única y transparente</span>
+        <h2>NO ES UN SISTEMA DE PAGO MENSUAL</h2>
+        <p class="lead-highlight">Activá una sola vez, <strong>¡tu licencia es tuya!</strong> Súper fácil de instalar, súper fácil de usar.</p>
+      </div>
+
+      <div class="license-grid">
+        <div class="license-card">
+          <div class="license-icon">🔑</div>
+          <h3>Licencia de por vida</h3>
+          <p>Incluye licencia definitiva para <strong>1 PC + 1 PC en red</strong> con <strong>30 días de capacitación incluidas</strong> para que domines el sistema al 100%.</p>
+        </div>
+
+        <div class="license-card">
+          <div class="license-icon">⚡</div>
+          <h3>En 15 minutos ya estás vendiendo</h3>
+          <p>Realizamos la <strong>instalación y configuración por acceso remoto</strong>. En apenas 15 minutos estás haciendo tus primeras ventas.</p>
+        </div>
+
+        <div class="license-card">
+          <div class="license-icon">🔄</div>
+          <h3>Probalo 10 días y conservá tus datos</h3>
+          <p>Probalo gratis por 10 días. Si te sirve, te comunicás por teléfono o WhatsApp, adquirís la licencia definitiva y <strong>continuás trabajando con todo lo que ya cargaste</strong> justo como lo dejaste.</p>
+        </div>
+
+        <div class="license-card">
+          <div class="license-icon">🛠️</div>
+          <h3>Ajustado a tus necesidades</h3>
+          <p>¿Tu comercio tiene un flujo particular? <strong>Ajustamos el programa a tus necesidades</strong> (consultanos por modificaciones personalizadas).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="caracteristicas">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Características destacadas</span>
+        <h2>Potencia comercial diseñada para tu mostrador</h2>
+        <p>Explorá cada pilar del sistema. Cambiá entre Modo Oscuro y Modo Claro arriba a la derecha para ver las placas promocionales en ambos estilos.</p>
+      </div>
+
+      <div class="promo-grid">
+        <article class="promo-card lightbox-trigger" data-group="promo" data-index="0">
+          <div class="promo-img-wrap">
+            <img src="assets/carrusel-dark/placa-01.jpg" data-dark="assets/carrusel-dark/placa-01.jpg" data-light="assets/carrusel-light/placa-01.jpg" alt="Facturación Electrónica ARCA (AFIP) y Ticket X" class="theme-image" />
+            <span class="zoom-badge">🔍 Ampliar</span>
+          </div>
+          <div class="promo-body">
+            <span class="step-num">01 / 05</span>
+            <h3>Facturación Electrónica ARCA (AFIP) y Ticket X</h3>
+            <p>Emisión instantánea con CAE y código QR oficial, vista previa en vivo antes de imprimir y soporte nativo para comanderas térmicas de 58mm y 80mm.</p>
+          </div>
+        </article>
+
+        <article class="promo-card lightbox-trigger" data-group="promo" data-index="1">
+          <div class="promo-img-wrap">
+            <img src="assets/carrusel-dark/placa-02.jpg" data-dark="assets/carrusel-dark/placa-02.jpg" data-light="assets/carrusel-light/placa-02.jpg" alt="Punto de Venta Multi-Ticket" class="theme-image" />
+            <span class="zoom-badge">🔍 Ampliar</span>
+          </div>
+          <div class="promo-body">
+            <span class="step-num">02 / 05</span>
+            <h3>Punto de Venta Multi-Ticket</h3>
+            <p>Atendé a varios clientes en simultáneo en distintas pestañas sin perder lo cargado, con lector de código de barras y buscador predictivo ultrarrápido.</p>
+          </div>
+        </article>
+
+        <article class="promo-card lightbox-trigger" data-group="promo" data-index="2">
+          <div class="promo-img-wrap">
+            <img src="assets/carrusel-dark/placa-03.jpg" data-dark="assets/carrusel-dark/placa-03.jpg" data-light="assets/carrusel-light/placa-03.jpg" alt="4 Listas de Precios Personalizables" class="theme-image" />
+            <span class="zoom-badge">🔍 Ampliar</span>
+          </div>
+          <div class="promo-body">
+            <span class="step-num">03 / 05</span>
+            <h3>4 Listas de Precios Personalizables</h3>
+            <p>Asignación automática por cliente (Efectivo, Débito/QR, Mayorista, Especial), cálculo automático de márgenes y actualización masiva desde Excel.</p>
+          </div>
+        </article>
+
+        <article class="promo-card lightbox-trigger" data-group="promo" data-index="3">
+          <div class="promo-img-wrap">
+            <img src="assets/carrusel-dark/placa-04.jpg" data-dark="assets/carrusel-dark/placa-04.jpg" data-light="assets/carrusel-light/placa-04.jpg" alt="Trabajo en Red y Anti-Apagones" class="theme-image" />
+            <span class="zoom-badge">🔍 Ampliar</span>
+          </div>
+          <div class="promo-body">
+            <span class="step-num">04 / 05</span>
+            <h3>Trabajo en Red y Anti-Apagones</h3>
+            <p>Múltiples cajas conectadas sincronizadas en tiempo real. Si se corta la luz, recupera los tickets abiertos y resguarda la base de datos con backup automático.</p>
+          </div>
+        </article>
+
+        <article class="promo-card lightbox-trigger" data-group="promo" data-index="4">
+          <div class="promo-img-wrap">
+            <img src="assets/carrusel-dark/placa-05.jpg" data-dark="assets/carrusel-dark/placa-05.jpg" data-light="assets/carrusel-light/placa-05.jpg" alt="Usuarios, Permisos y Auditoría" class="theme-image" />
+            <span class="zoom-badge">🔍 Ampliar</span>
+          </div>
+          <div class="promo-body">
+            <span class="step-num">05 / 05</span>
+            <h3>Usuarios, Permisos y Auditoría</h3>
+            <p>Perfiles diferenciados de Cajero y Administrador, topes de descuento configurables, ranking de ventas por vendedor y registro auditado de cada movimiento.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="vista-previa">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Conocé el programa por dentro</span>
+        <h2>Vista previa de cada módulo del sistema</h2>
+        <p>Hacé clic en cualquier pantalla para ampliarla en alta definición y recorrer todos los módulos con las flechas o deslizando.</p>
+      </div>
+      <div class="screens-grid">
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="0">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Apertura de Caja y Turno</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/01-apertura-caja.jpg" alt="Apertura de Caja y Turno" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Apertura de Caja y Turno</h3><p>Selección de caja, usuario, PIN de seguridad y fondo inicial.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="1">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Punto de Venta Multi-Ticket</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/02-punto-venta-multiticket.jpg" alt="Punto de Venta Multi-Ticket" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Punto de Venta Multi-Ticket</h3><p>Pestañas simultáneas, buscador F1, vista previa de ticket en vivo y cobro rápido F12.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="2">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Análisis y Reportes Estadísticos</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/03-reportes-estadisticos.jpg" alt="Análisis y Reportes Estadísticos" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Análisis y Reportes Estadísticos</h3><p>Evolución diaria, medios de pago más usados y ranking por rubro.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="3">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Reportes de Ventas, Ganancias Netas y Consulta de Tickets</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/04-reportes-ventas-ganancias.jpg" alt="Reportes de Ventas, Ganancias Netas y Consulta de Tickets" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Reportes de Ventas, Ganancias Netas y Consulta de Tickets</h3><p>Cálculo real de ganancia neta, reimpresión de comprobantes y exportación a Excel.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="4">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Gestión de Usuarios y Nivel de Acceso</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/05-gestion-usuarios-permisos.jpg" alt="Gestión de Usuarios y Nivel de Acceso" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Gestión de Usuarios y Nivel de Acceso</h3><p>Control granular de 20 permisos por perfil, tope de descuento y límite de cuenta corriente.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="5">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Cierre de Caja / Corte Z del Turno</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/06-cierre-caja-corte-z.jpg" alt="Cierre de Caja / Corte Z del Turno" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Cierre de Caja / Corte Z del Turno</h3><p>Arqueo detallado de efectivo esperado, ventas digitales y desglose por rubro.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="6">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Gestión de Clientes, Listas Asignadas y Cuentas Corrientes</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/07-clientes-cuentas-corrientes.jpg" alt="Gestión de Clientes, Listas Asignadas y Cuentas Corrientes" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Gestión de Clientes, Listas Asignadas y Cuentas Corrientes</h3><p>Padrón con condición ante IVA, lista habitual y control de saldos deudores.</p></div>
+        </article>
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="7">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Gestión de Artículos, Rubros y 4 Listas de Precios</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/08-articulos-listas-precios.jpg" alt="Gestión de Artículos, Rubros y 4 Listas de Precios" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Gestión de Artículos, Rubros y 4 Listas de Precios</h3><p>Importación/exportación inteligente desde Excel y control de stock mínimo.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="8">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Configuración del Sistema [F7]</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/09-configuracion-arca-impresora.jpg" alt="Configuración del Sistema [F7]" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Configuración del Sistema [F7]</h3><p>Modo Servidor/Terminal en red, personalización de ticket con QR ARCA e impresora.</p></div>
+        </article>
+
+        <article class="screen-card lightbox-trigger" data-group="screens" data-index="9">
+          <div class="window-bar"><span class="win-dots"><i></i><i></i><i></i></span><span class="win-title">Compras e Ingreso de Mercadería al Stock</span></div>
+          <div class="screen-img-wrap"><img src="assets/capturas/10-compras-ingreso-stock.jpg" alt="Compras e Ingreso de Mercadería al Stock" /><span class="zoom-badge">🔍 Ver pantalla completa</span></div>
+          <div class="screen-info"><h3>Compras e Ingreso de Mercadería al Stock</h3><p>Carga ágil de facturas de proveedores, costos actualizados y alta rápida de artículos.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="descargar">
+    <div class="container">
+      <div class="download-box">
+        <div class="download-info">
+          <span class="section-tag">Prueba sin compromiso por 10 días</span>
+          <h2>Descargá la Demo de DMA Facturación y Stock+</h2>
+          <p>Probalo gratis por 10 días con datos reales de tu negocio. Si te sirve, nos escribís por teléfono o WhatsApp, activás tu <strong>licencia definitiva de por vida</strong> y seguís trabajando con todo lo que cargaste, justo como lo dejaste.</p>
+          <ul class="req-list">
+            <li>✔ Instalación guiada súper rápida para Windows 10 / 11 (64 bits)</li>
+            <li>✔ ¿Preferís que lo instalemos por vos? Lo configuramos por acceso remoto en 15 minutos</li>
+            <li>✔ Soporte para impresoras térmicas 58mm / 80mm y lectores de código de barras</li>
+          </ul>
+        </div>
+
+                <div class="download-action">
+          <div class="file-card">
+            <span class="file-icon">📦</span>
+            <div class="file-meta">
+              <strong>DMA_Facturacion_Stock_Demo_v1.1.zip</strong>
+              <span>Versión 1.1 • Descarga directa y segura (Windows 10/11)</span>
+            </div>
+          </div>
+          <a href="https://github.com/computecnica/DMA_FacturacionyStock/releases/download/V1.1/DMA_Facturacion_Stock_V1.1_Demo.zip" class="btn btn-primary btn-lg btn-block">
+            ⬇ Descargar Instalador Demo
+          </a>
+          <p class="download-note">
+            ¿Necesitás ayuda con la instalación? <a href="https://wa.me" target="_blank" rel="noopener">Pedí instalación remota por WhatsApp</a>.
+          </p>
+        </div>
+
+          <a href="https://github.com/computecnica/DMA_FacturacionyStock/releases/download/V1.1/DMA_Facturacion_Stock_V1.1_Demo.zip" target="_blank" rel="noopener" class="btn btn-primary btn-lg btn-block">
+            ⬇ Descargar Instalador Demo
+          </a>
+          <p class="download-note">
+            ¿Necesitás ayuda con la instalación? <a href="https://wa.me" target="_blank" rel="noopener">Pedí instalación remota por WhatsApp</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="contacto">
+    <div class="container">
+      <div class="contact-box">
+        <span class="section-tag">Atención directa y personalizada</span>
+        <h2>¿Listo para implementar DMA en tu negocio?</h2>
+        <p>Consultanos por tu licencia de por vida (1 PC + 1 PC en red), capacitación incluida o modificaciones a medida para tu rubro.</p>
+
+        <div class="contact-details">
+          <div class="contact-item"><span>🕒</span><div><strong>Horario de atención</strong><p>Lunes a viernes de 10:00 a 18:00 hs</p></div></div>
+          <div class="contact-item"><span>📧</span><div><strong>Correo electrónico</strong><p><a href="mailto:dmasoftware@outlook.com">dmasoftware@outlook.com</a></p></div></div>
+        </div>
+
+        <div class="contact-buttons">
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">💬 WhatsApp Línea 1: 264-4576933</a>
+          <a href="https://wa.me" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">💬 WhatsApp Línea 2: 264-4579000</a>
+          <a href="mailto:dmasoftware@https://outlook.com" class="btn btn-outline btn-lg">✉ Enviar consulta por Correo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="DMA" class="footer-logo" />
+        <span><strong>DMA Facturación y Stock+</strong> • Software Comercial</span>
+      </div>
+      <p class="copyright">© 2026 DMA Software. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <span class="lightbox-counter" id="lightboxCounter">1 / 10</span>
+        <h3 class="lightbox-title" id="lightboxTitle">Título del módulo</h3>
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="lightbox-stage">
+        <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Anterior">❮</button>
+        <img id="lightboxImg" src="" alt="" />
+        <button class="lightbox-nav next" id="lightboxNext" aria-label="Siguiente">❯</button>
+      </div>
+      <p class="lightbox-desc" id="lightboxDesc">Descripción del módulo</p>
+    </div>
+  </div>
+
+  <a href="https://wa.me" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contactar por WhatsApp" title="Chatear por WhatsApp (264-4576933)">
+    <svg viewBox="0 0 32 32" width="34" height="34" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.46 1.71 6.404L3.2 28.8l6.566-1.722a12.74 12.74 0 0 0 6.238 1.622h.006c7.058 0 12.796-5.74 12.796-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.336h-.004a10.6 10.6 0 0 1-5.404-1.48l-.388-.23-3.896 1.022 1.04-3.798-.252-.402a10.575 10.575 0 0 1-1.626-5.648c0-5.858 4.768-10.624 10.63-10.624 2.838 0 5.506 1.106 7.512 3.114a10.556 10.556 0 0 1 3.112 7.514c0 5.86-4.768 10.632-10.724 10.632zm5.832-7.962c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.826 1.04-1.012 1.254-.186.212-.374.24-.694.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.896-1.778-2.216-.186-.32-.02-.492.14-.652.144-.144.32-.374.48-.56.16-.186.212-.32.32-.534.106-.212.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.854.4-.292.32-1.12 1.094-1.12 2.668 0 1.574 1.146 3.094 1.306 3.308.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.128.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

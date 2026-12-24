@@ -1,0 +1,20 @@
+# Sitio Web Oficial - DMA Facturación y Stock+
+
+## Qué incluye este paquete
+1. `index.html`, `styles.css` y `script.js`: Sitio web completo con soporte automático para **Modo Oscuro** y **Modo Claro**.
+2. `assets/capturas/`: Las **10 capturas reales del sistema** listas en la galería *Vista Previa* con ventana estilo escritorio y visor ampliado (Lightbox con flechas y teclado).
+3. `assets/carrusel-light/` y `assets/carrusel-dark/`:
+   - Las 5 placas en **Modo Claro** ya están incluidas (`placa-01.jpg` a `placa-05.jpg`).
+   - En `assets/carrusel-dark/`, copiá las 5 placas oscuras que descargaste anteriormente con los nombres `placa-01.jpg`, `placa-02.jpg`, `placa-03.jpg`, `placa-04.jpg` y `placa-05.jpg` (mientras tanto tienen un respaldo automático para que nunca se vean rotas).
+4. `descargas/`: Carpeta para colocar tu instalador compilado `DMA_Facturacion_Stock_Demo.exe`.
+
+## Cómo probarlo en tu PC
+1. Descomprimí el ZIP en una carpeta de tu computadora.
+2. Pegá tu archivo `DMA_Facturacion_Stock_Demo.exe` dentro de `descargas/`.
+3. Hacé doble clic en `index.html` para verlo funcionando en tu navegador.
+
+## Cómo subirlo gratis a Internet
+1. Ingresá a https://app.netlify.com/drop (o Vercel).
+2. Arrastrá la carpeta completa `dma-web` dentro de la ventana del navegador.
+3. En segundos tendrás tu enlace público listo para compartir por WhatsApp e Instagram.
+*(Consejo: Si tu instalador `.exe` pesa más de 50 MB, subilo a **GitHub Releases** y pegá ese enlace directo en el botón `id="downloadBtn"` de `index.html`).*
