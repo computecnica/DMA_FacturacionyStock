@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://computecnica.github.io/DMA_FacturacionyStock/sitemap.xml
